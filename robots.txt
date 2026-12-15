@@ -1,3 +1,4 @@
-# PRÉVIA: bloqueia o Google até ir para o domínio definitivo
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://premoldadosxavantes.com.br/sitemap.xml
