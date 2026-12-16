@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/oswald.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/estilo.css?v=3">
+<link rel="stylesheet" href="assets/css/estilo.css?v=4">
 <script>document.documentElement.classList.replace('no-js','js')</script>
 
 <script type="application/ld+json">
@@ -121,39 +121,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<!-- ícones -->
-<svg width="0" height="0" class="absolute" aria-hidden="true">
-  <symbol id="i-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.13c-.24.69-1.42 1.32-1.96 1.37-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.27.25-.28.55-.35.73-.35l.52.01c.17.01.39-.06.61.47.24.56.79 1.92.86 2.06.07.14.11.3.02.48-.09.18-.14.3-.27.46l-.41.48c-.14.14-.28.29-.12.57.16.28.71 1.18 1.53 1.91 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.6-.07.16-.18.69-.8.88-1.08.18-.28.37-.23.62-.14.25.09 1.6.76 1.87.9.28.14.46.21.53.32.07.12.07.67-.17 1.36Z"/></symbol>
-  <symbol id="i-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
-  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7v5l3 2"/></symbol>
-  <symbol id="i-capacete" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 17h18M5 17a7 7 0 0 1 14 0M10 10V6.5a2 2 0 0 1 4 0V10"/></symbol>
-  <symbol id="i-regua" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 15 15 3l6 6L9 21Z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="m7 11 2 2m1-5 2 2m1-5 2 2"/></symbol>
-  <symbol id="i-caminhao" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M2 6h11v10H2zM13 9h4l3 3.5V16h-7z"/><circle cx="6" cy="17.5" r="1.8" fill="currentColor"/><circle cx="17" cy="17.5" r="1.8" fill="currentColor"/></symbol>
-  <symbol id="i-camadas" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="m12 3 9 5-9 5-9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
-  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></symbol>
-</svg>
-
-<!-- ============ TOPO FIXO ============ -->
+<!--topo-->
 <header id="topo" class="fixed inset-x-0 top-0 z-50 transition-all duration-500 ease-solido data-[rolou]:bg-noite-950/85 data-[rolou]:shadow-[0_10px_40px_-20px_rgb(0_0_0/0.6)] data-[rolou]:backdrop-blur-xl">
   <div class="mx-auto flex h-18 max-w-7xl items-center justify-between gap-6 px-5 sm:px-8">
-    <a href="#inicio" class="shrink-0" aria-label="Lajes Xavantes, início">
-      <img src="assets/img/logo-claro.webp" alt="Lajes Xavantes Pré-Moldados" width="640" height="311" class="h-11 w-auto sm:h-12">
+    <a href="/" class="shrink-0" aria-label="Lajes Xavantes, página inicial">
+      <img src="/assets/img/logo-claro.webp" alt="Lajes Xavantes Pré-Moldados" width="640" height="311" class="h-11 w-auto sm:h-12">
     </a>
-    <nav class="hidden items-center gap-8 text-sm font-medium text-white/75 lg:flex" aria-label="Seções">
+    <nav class="hidden items-center gap-8 text-sm font-medium text-white/75 lg:flex" aria-label="Páginas">
       <a href="/laje-trelicada/" class="transition hover:text-ouro-claro">Laje treliçada</a>
       <a href="/laje-protendida/" class="transition hover:text-ouro-claro">Laje protendida</a>
-      <a href="#calculadora" class="transition hover:text-ouro-claro">Qual laje usar</a>
-      <a href="#obras" class="transition hover:text-ouro-claro">Obras</a>
-      <a href="#atendimento" class="transition hover:text-ouro-claro">Onde atendemos</a>
+      <a href="/#calculadora" class="transition hover:text-ouro-claro">Qual laje usar</a>
+      <a href="/cidades-atendidas/" class="transition hover:text-ouro-claro">Cidades atendidas</a>
     </nav>
     <a href="#orcamento" class="btn btn-ouro min-h-11 px-5 text-sm" data-cta="topo">
-      <svg class="size-5"><use href="#i-zap"/></svg>Orçamento
+      <svg class="size-5"><use href="/assets/img/icones.svg#i-zap"/></svg>Orçamento
     </a>
   </div>
 </header>
+<!--/topo-->
 
 <main id="inicio">
 
@@ -185,10 +170,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </p>
       <div class="surge mt-9 flex flex-col gap-3 sm:flex-row" style="--atraso:240ms">
         <a href="#calculadora" class="btn btn-ouro px-7 text-base" data-cta="hero-calculadora">
-          Descobrir a laje da minha obra<svg class="size-5"><use href="#i-seta"/></svg>
+          Descobrir a laje da minha obra<svg class="size-5"><use href="/assets/img/icones.svg#i-seta"/></svg>
         </a>
         <a href="#" class="btn btn-vidro px-7 text-base" data-zap="Olá! Vim pelo site e quero um orçamento de laje." data-cta="hero-whatsapp">
-          <svg class="size-5"><use href="#i-zap"/></svg>Falar no WhatsApp
+          <svg class="size-5"><use href="/assets/img/icones.svg#i-zap"/></svg>Falar no WhatsApp
         </a>
       </div>
     </div>
@@ -250,7 +235,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="p-4"><dt class="font-mono text-[0.68rem] uppercase tracking-[0.15em] text-noite/50">Ideal até</dt><dd class="mt-1 font-mono text-lg font-semibold">5,5 m</dd></div>
           </dl>
           <p class="mt-5 text-sm text-noite/60">Casas térreas · sobrados · garagens · edículas · varandas</p>
-          <div class="mt-7 flex flex-wrap items-center gap-x-7 gap-y-3"><a href="/laje-trelicada/" class="btn btn-noite px-5 text-sm">Conhecer a laje treliçada</a><a href="#" class="inline-flex items-center gap-2 font-semibold text-ouro-escuro transition hover:gap-3" data-zap="Olá! Quero um orçamento de laje treliçada." data-cta="produto-trelicada">Orçar<svg class="size-5"><use href="#i-seta"/></svg></a></div>
+          <div class="mt-7 flex flex-wrap items-center gap-x-7 gap-y-3"><a href="/laje-trelicada/" class="btn btn-noite px-5 text-sm">Conhecer a laje treliçada</a><a href="#" class="inline-flex items-center gap-2 font-semibold text-ouro-escuro transition hover:gap-3" data-zap="Olá! Quero um orçamento de laje treliçada." data-cta="produto-trelicada">Orçar<svg class="size-5"><use href="/assets/img/icones.svg#i-seta"/></svg></a></div>
         </div>
       </article>
 
@@ -270,7 +255,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="p-4"><dt class="font-mono text-[0.68rem] uppercase tracking-[0.15em] text-white/50">Pilares</dt><dd class="mt-1 font-mono text-lg font-semibold">reduzidos</dd></div>
           </dl>
           <p class="mt-5 text-sm text-white/55">Prédios · galpões · salões · estacionamentos · comércio</p>
-          <div class="mt-7 flex flex-wrap items-center gap-x-7 gap-y-3"><a href="/laje-protendida/" class="btn btn-ouro px-5 text-sm">Conhecer a laje protendida</a><a href="#" class="inline-flex items-center gap-2 font-semibold text-ouro-claro transition hover:gap-3" data-zap="Olá! Quero um orçamento de laje protendida." data-cta="produto-protendida">Orçar<svg class="size-5"><use href="#i-seta"/></svg></a></div>
+          <div class="mt-7 flex flex-wrap items-center gap-x-7 gap-y-3"><a href="/laje-protendida/" class="btn btn-ouro px-5 text-sm">Conhecer a laje protendida</a><a href="#" class="inline-flex items-center gap-2 font-semibold text-ouro-claro transition hover:gap-3" data-zap="Olá! Quero um orçamento de laje protendida." data-cta="produto-protendida">Orçar<svg class="size-5"><use href="/assets/img/icones.svg#i-seta"/></svg></a></div>
         </div>
       </article>
     </div>
@@ -279,14 +264,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="mt-6 grid gap-6 md:grid-cols-[1.4fr_1fr]">
       <div class="surge relative overflow-hidden rounded-2xl bg-white p-7 ring-1 ring-noite/5 sm:p-9">
         <div class="flex items-start gap-5">
-          <span class="grid size-12 shrink-0 place-items-center rounded-xl bg-ouro/15 text-ouro-escuro"><svg class="size-6"><use href="#i-camadas"/></svg></span>
+          <span class="grid size-12 shrink-0 place-items-center rounded-xl bg-ouro/15 text-ouro-escuro"><svg class="size-6"><use href="/assets/img/icones.svg#i-camadas"/></svg></span>
           <div>
             <h3 class="text-2xl font-semibold">Por que enchimento em EPS?</h3>
             <ul class="mt-4 grid gap-3 text-noite/75 sm:grid-cols-2">
-              <li class="flex gap-2.5"><svg class="mt-0.5 size-5 shrink-0 text-ouro-escuro"><use href="#i-check"/></svg>Laje mais leve, estrutura mais econômica</li>
-              <li class="flex gap-2.5"><svg class="mt-0.5 size-5 shrink-0 text-ouro-escuro"><use href="#i-check"/></svg>Montagem rápida, menos mão de obra</li>
-              <li class="flex gap-2.5"><svg class="mt-0.5 size-5 shrink-0 text-ouro-escuro"><use href="#i-check"/></svg>Conforto térmico e acústico</li>
-              <li class="flex gap-2.5"><svg class="mt-0.5 size-5 shrink-0 text-ouro-escuro"><use href="#i-check"/></svg>Menos quebra no transporte</li>
+              <li class="flex gap-2.5"><svg class="mt-0.5 size-5 shrink-0 text-ouro-escuro"><use href="/assets/img/icones.svg#i-check"/></svg>Laje mais leve, estrutura mais econômica</li>
+              <li class="flex gap-2.5"><svg class="mt-0.5 size-5 shrink-0 text-ouro-escuro"><use href="/assets/img/icones.svg#i-check"/></svg>Montagem rápida, menos mão de obra</li>
+              <li class="flex gap-2.5"><svg class="mt-0.5 size-5 shrink-0 text-ouro-escuro"><use href="/assets/img/icones.svg#i-check"/></svg>Conforto térmico e acústico</li>
+              <li class="flex gap-2.5"><svg class="mt-0.5 size-5 shrink-0 text-ouro-escuro"><use href="/assets/img/icones.svg#i-check"/></svg>Menos quebra no transporte</li>
             </ul>
           </div>
         </div>
@@ -297,7 +282,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="relative mt-auto p-7">
           <h3 class="text-2xl font-semibold">Tampas de fossa</h3>
           <p class="mt-1 text-white/70">Pré-moldadas, prontas para instalar.</p>
-          <a href="#" class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-ouro-claro" data-zap="Olá! Quero um orçamento de tampa de fossa." data-cta="produto-tampa">Orçar<svg class="size-4"><use href="#i-seta"/></svg></a>
+          <a href="#" class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-ouro-claro" data-zap="Olá! Quero um orçamento de tampa de fossa." data-cta="produto-tampa">Orçar<svg class="size-4"><use href="/assets/img/icones.svg#i-seta"/></svg></a>
         </div>
       </article>
     </div>
@@ -359,7 +344,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
 
         <a href="#" id="calc-cta" class="btn btn-ouro mt-8 w-full text-base" data-cta="calculadora">
-          <svg class="size-5"><use href="#i-zap"/></svg>Confirmar com o engenheiro
+          <svg class="size-5"><use href="/assets/img/icones.svg#i-zap"/></svg>Confirmar com o engenheiro
         </a>
         <p class="mt-3 text-center text-xs text-white/45">Indicação inicial. A definição final depende do projeto e das cargas.</p>
       </div>
@@ -427,22 +412,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <ol class="grid gap-5">
         <li class="surge rounded-2xl border border-noite/10 bg-prata-50 p-7 sm:p-8">
-          <div class="flex items-center gap-4"><span class="font-mono text-sm font-bold text-ouro-escuro">01</span><span class="grid size-11 place-items-center rounded-xl bg-noite text-ouro-claro"><svg class="size-6"><use href="#i-capacete"/></svg></span></div>
+          <div class="flex items-center gap-4"><span class="font-mono text-sm font-bold text-ouro-escuro">01</span><span class="grid size-11 place-items-center rounded-xl bg-noite text-ouro-claro"><svg class="size-6"><use href="/assets/img/icones.svg#i-capacete"/></svg></span></div>
           <h3 class="mt-5 text-2xl font-semibold">Engenheiro no atendimento</h3>
           <p class="mt-2 leading-relaxed text-noite/70">Quem responde entende de cálculo. A gente olha o vão e o uso antes de fechar, e evita o erro mais comum do mercado: comprar a laje errada.</p>
         </li>
         <li class="surge rounded-2xl border border-noite/10 bg-prata-50 p-7 sm:p-8" style="--atraso:80ms">
-          <div class="flex items-center gap-4"><span class="font-mono text-sm font-bold text-ouro-escuro">02</span><span class="grid size-11 place-items-center rounded-xl bg-noite text-ouro-claro"><svg class="size-6"><use href="#i-regua"/></svg></span></div>
+          <div class="flex items-center gap-4"><span class="font-mono text-sm font-bold text-ouro-escuro">02</span><span class="grid size-11 place-items-center rounded-xl bg-noite text-ouro-claro"><svg class="size-6"><use href="/assets/img/icones.svg#i-regua"/></svg></span></div>
           <h3 class="mt-5 text-2xl font-semibold">Sinceridade técnica</h3>
           <p class="mt-2 leading-relaxed text-noite/70">Se a sua obra pede treliçada, a gente não empurra protendida. Se pede protendida, a gente explica por quê. Sem flecha, sem trinca, sem surpresa.</p>
         </li>
         <li class="surge rounded-2xl border border-noite/10 bg-prata-50 p-7 sm:p-8" style="--atraso:160ms">
-          <div class="flex items-center gap-4"><span class="font-mono text-sm font-bold text-ouro-escuro">03</span><span class="grid size-11 place-items-center rounded-xl bg-noite text-ouro-claro"><svg class="size-6"><use href="#i-relogio"/></svg></span></div>
+          <div class="flex items-center gap-4"><span class="font-mono text-sm font-bold text-ouro-escuro">03</span><span class="grid size-11 place-items-center rounded-xl bg-noite text-ouro-claro"><svg class="size-6"><use href="/assets/img/icones.svg#i-relogio"/></svg></span></div>
           <h3 class="mt-5 text-2xl font-semibold">Obra parada custa caro</h3>
           <p class="mt-2 leading-relaxed text-noite/70">Prazo combinado é prazo cumprido, do pedido até a entrega na sua obra. A fábrica fica em Rolândia, perto de você.</p>
         </li>
         <li class="surge rounded-2xl border border-noite/10 bg-prata-50 p-7 sm:p-8" style="--atraso:240ms">
-          <div class="flex items-center gap-4"><span class="font-mono text-sm font-bold text-ouro-escuro">04</span><span class="grid size-11 place-items-center rounded-xl bg-noite text-ouro-claro"><svg class="size-6"><use href="#i-caminhao"/></svg></span></div>
+          <div class="flex items-center gap-4"><span class="font-mono text-sm font-bold text-ouro-escuro">04</span><span class="grid size-11 place-items-center rounded-xl bg-noite text-ouro-claro"><svg class="size-6"><use href="/assets/img/icones.svg#i-caminhao"/></svg></span></div>
           <h3 class="mt-5 text-2xl font-semibold">Tudo num só fornecedor</h3>
           <p class="mt-2 leading-relaxed text-noite/70">Treliçada, protendida e tampa de fossa no mesmo lugar. Um contato só para a obra inteira.</p>
         </li>
@@ -483,9 +468,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="olho surge">Quem constrói, recomenda</p>
     <h2 class="surge mt-4 text-4xl font-semibold leading-none sm:text-6xl">Na palavra de quem usou</h2>
     <div class="mt-12 -mx-5 flex snap-x snap-mandatory gap-5 overflow-x-auto px-5 pb-4 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0">
-      <figure class="depo surge"><button type="button" class="depo-play" data-video="assets/video/depoimento-1.mp4" aria-label="Assistir depoimento"><img src="assets/img/depoimento-1.webp" alt="" width="1080" height="1920" loading="lazy"><span><svg class="size-7"><use href="#i-play"/></svg></span></button><figcaption><strong>Nome</strong>Construtora · cidade</figcaption></figure>
-      <figure class="depo surge"><button type="button" class="depo-play" data-video="assets/video/depoimento-2.mp4" aria-label="Assistir depoimento"><img src="assets/img/depoimento-2.webp" alt="" width="1080" height="1920" loading="lazy"><span><svg class="size-7"><use href="#i-play"/></svg></span></button><figcaption><strong>Nome</strong>Obra residencial · cidade</figcaption></figure>
-      <figure class="depo surge"><button type="button" class="depo-play" data-video="assets/video/depoimento-3.mp4" aria-label="Assistir depoimento"><img src="assets/img/depoimento-3.webp" alt="" width="1080" height="1920" loading="lazy"><span><svg class="size-7"><use href="#i-play"/></svg></span></button><figcaption><strong>Nome</strong>Engenheiro · cidade</figcaption></figure>
+      <figure class="depo surge"><button type="button" class="depo-play" data-video="assets/video/depoimento-1.mp4" aria-label="Assistir depoimento"><img src="assets/img/depoimento-1.webp" alt="" width="1080" height="1920" loading="lazy"><span><svg class="size-7"><use href="/assets/img/icones.svg#i-play"/></svg></span></button><figcaption><strong>Nome</strong>Construtora · cidade</figcaption></figure>
+      <figure class="depo surge"><button type="button" class="depo-play" data-video="assets/video/depoimento-2.mp4" aria-label="Assistir depoimento"><img src="assets/img/depoimento-2.webp" alt="" width="1080" height="1920" loading="lazy"><span><svg class="size-7"><use href="/assets/img/icones.svg#i-play"/></svg></span></button><figcaption><strong>Nome</strong>Obra residencial · cidade</figcaption></figure>
+      <figure class="depo surge"><button type="button" class="depo-play" data-video="assets/video/depoimento-3.mp4" aria-label="Assistir depoimento"><img src="assets/img/depoimento-3.webp" alt="" width="1080" height="1920" loading="lazy"><span><svg class="size-7"><use href="/assets/img/icones.svg#i-play"/></svg></span></button><figcaption><strong>Nome</strong>Engenheiro · cidade</figcaption></figure>
     </div>
   </div>
 </section>
@@ -512,19 +497,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2 class="surge mt-4 text-4xl font-semibold leading-none sm:text-6xl">100 km a partir de Rolândia</h2>
       <p class="surge mt-5 text-lg leading-relaxed text-noite/70">Fábrica própria na BR-369, km 176. Entregamos em todo o norte do Paraná.</p>
       <ul class="surge mt-8 flex flex-wrap gap-2.5">
-        <li class="flex items-center gap-1.5 rounded-full border border-noite/10 bg-prata-50 px-4 py-2 text-sm font-medium"><svg class="size-4 text-ouro-escuro"><use href="#i-pin"/></svg>Rolândia</li>
-        <li class="flex items-center gap-1.5 rounded-full border border-noite/10 bg-prata-50 px-4 py-2 text-sm font-medium"><svg class="size-4 text-ouro-escuro"><use href="#i-pin"/></svg>Londrina</li>
-        <li class="flex items-center gap-1.5 rounded-full border border-noite/10 bg-prata-50 px-4 py-2 text-sm font-medium"><svg class="size-4 text-ouro-escuro"><use href="#i-pin"/></svg>Cambé</li>
-        <li class="flex items-center gap-1.5 rounded-full border border-noite/10 bg-prata-50 px-4 py-2 text-sm font-medium"><svg class="size-4 text-ouro-escuro"><use href="#i-pin"/></svg>Arapongas</li>
-        <li class="flex items-center gap-1.5 rounded-full border border-noite/10 bg-prata-50 px-4 py-2 text-sm font-medium"><svg class="size-4 text-ouro-escuro"><use href="#i-pin"/></svg>Jaguapitã</li>
-        <li class="flex items-center gap-1.5 rounded-full border border-noite/10 bg-prata-50 px-4 py-2 text-sm font-medium"><svg class="size-4 text-ouro-escuro"><use href="#i-pin"/></svg>Astorga</li>
+        <li class="flex items-center gap-1.5 rounded-full border border-noite/10 bg-prata-50 px-4 py-2 text-sm font-medium"><svg class="size-4 text-ouro-escuro"><use href="/assets/img/icones.svg#i-pin"/></svg>Rolândia</li>
+        <li class="flex items-center gap-1.5 rounded-full border border-noite/10 bg-prata-50 px-4 py-2 text-sm font-medium"><svg class="size-4 text-ouro-escuro"><use href="/assets/img/icones.svg#i-pin"/></svg>Londrina</li>
+        <li class="flex items-center gap-1.5 rounded-full border border-noite/10 bg-prata-50 px-4 py-2 text-sm font-medium"><svg class="size-4 text-ouro-escuro"><use href="/assets/img/icones.svg#i-pin"/></svg>Cambé</li>
+        <li class="flex items-center gap-1.5 rounded-full border border-noite/10 bg-prata-50 px-4 py-2 text-sm font-medium"><svg class="size-4 text-ouro-escuro"><use href="/assets/img/icones.svg#i-pin"/></svg>Arapongas</li>
+        <li class="flex items-center gap-1.5 rounded-full border border-noite/10 bg-prata-50 px-4 py-2 text-sm font-medium"><svg class="size-4 text-ouro-escuro"><use href="/assets/img/icones.svg#i-pin"/></svg>Jaguapitã</li>
+        <li class="flex items-center gap-1.5 rounded-full border border-noite/10 bg-prata-50 px-4 py-2 text-sm font-medium"><svg class="size-4 text-ouro-escuro"><use href="/assets/img/icones.svg#i-pin"/></svg>Astorga</li>
         <li class="rounded-full px-4 py-2 text-sm text-noite/55">e região</li>
       </ul>
       <dl class="surge mt-10 grid gap-6 sm:grid-cols-2">
-        <div class="flex gap-4"><svg class="size-6 shrink-0 text-ouro-escuro"><use href="#i-relogio"/></svg><div><dt class="font-semibold">Horário</dt><dd class="mt-1 text-noite/65">Seg a sex, 7h às 17h<br>Sábado, 7h às 12h</dd></div></div>
-        <div class="flex gap-4"><svg class="size-6 shrink-0 text-ouro-escuro"><use href="#i-pin"/></svg><div><dt class="font-semibold">Fábrica</dt><dd class="mt-1 text-noite/65">BR-369, km 176<br>Rolândia-PR</dd></div></div>
+        <div class="flex gap-4"><svg class="size-6 shrink-0 text-ouro-escuro"><use href="/assets/img/icones.svg#i-relogio"/></svg><div><dt class="font-semibold">Horário</dt><dd class="mt-1 text-noite/65">Seg a sex, 7h às 17h<br>Sábado, 7h às 12h</dd></div></div>
+        <div class="flex gap-4"><svg class="size-6 shrink-0 text-ouro-escuro"><use href="/assets/img/icones.svg#i-pin"/></svg><div><dt class="font-semibold">Fábrica</dt><dd class="mt-1 text-noite/65">BR-369, km 176<br>Rolândia-PR</dd></div></div>
       </dl>
-      <a href="#" class="surge btn btn-noite mt-10" data-zap="Olá! Vocês entregam laje na cidade de " data-cta="atendimento"><svg class="size-5"><use href="#i-zap"/></svg>Entregam na minha cidade?</a>
+      <a href="#" class="surge btn btn-noite mt-10" data-zap="Olá! Vocês entregam laje na cidade de " data-cta="atendimento"><svg class="size-5"><use href="/assets/img/icones.svg#i-zap"/></svg>Entregam na minha cidade?</a>
     </div>
     <div class="surge relative overflow-hidden rounded-2xl bg-prata-100 ring-1 ring-noite/10">
       <iframe title="Mapa da fábrica Lajes Xavantes na BR-369, km 176, Rolândia" src="https://www.google.com/maps?q=BR-369+km+176+Rol%C3%A2ndia+PR&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="aspect-[4/3.4] w-full grayscale-[0.4]"></iframe>
@@ -542,9 +527,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2 class="surge mt-4 text-4xl font-semibold leading-none sm:text-6xl">Vamos escolher a laje certa juntos</h2>
       <p class="surge mt-5 text-lg leading-relaxed text-white/70">Preencha em 30 segundos. Ao enviar, o WhatsApp abre com a mensagem pronta: é só confirmar.</p>
       <ul class="surge mt-8 grid gap-3 text-white/85">
-        <li class="flex items-center gap-3"><svg class="size-5 text-ouro-claro"><use href="#i-check"/></svg>Resposta rápida no WhatsApp</li>
-        <li class="flex items-center gap-3"><svg class="size-5 text-ouro-claro"><use href="#i-check"/></svg>Indicação técnica antes do preço</li>
-        <li class="flex items-center gap-3"><svg class="size-5 text-ouro-claro"><use href="#i-check"/></svg>Sem compromisso</li>
+        <li class="flex items-center gap-3"><svg class="size-5 text-ouro-claro"><use href="/assets/img/icones.svg#i-check"/></svg>Resposta rápida no WhatsApp</li>
+        <li class="flex items-center gap-3"><svg class="size-5 text-ouro-claro"><use href="/assets/img/icones.svg#i-check"/></svg>Indicação técnica antes do preço</li>
+        <li class="flex items-center gap-3"><svg class="size-5 text-ouro-claro"><use href="/assets/img/icones.svg#i-check"/></svg>Sem compromisso</li>
       </ul>
       <p class="surge mt-10 text-white/60">Prefere ligar? <a href="tel:+5543999371046" class="font-semibold text-white underline decoration-ouro underline-offset-4" data-cta="telefone">(43) 99937-1046</a></p>
     </div>
@@ -597,7 +582,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <input type="hidden" name="vao" id="f-vao">
 
       <button type="submit" class="btn btn-ouro mt-8 w-full text-base" data-cta="formulario">
-        <svg class="size-5"><use href="#i-zap"/></svg>Continuar no WhatsApp
+        <svg class="size-5"><use href="/assets/img/icones.svg#i-zap"/></svg>Continuar no WhatsApp
       </button>
       <p class="mt-4 text-center text-xs text-white/45">Seus dados vão só para este atendimento, pelo WhatsApp.</p>
     </form>
@@ -625,7 +610,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 </main>
 
-<!-- ============ RODAPÉ ============ -->
+<!--rodape-->
 <footer class="relative bg-noite-950 pb-28 pt-16 text-white/70 sm:pb-12">
   <div class="mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 md:grid-cols-2 lg:grid-cols-[1.3fr_0.8fr_1.4fr_0.9fr]">
     <div>
@@ -638,6 +623,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><a href="/laje-trelicada/" class="hover:text-ouro-claro">Laje treliçada</a></li>
         <li><a href="/laje-protendida/" class="hover:text-ouro-claro">Laje protendida</a></li>
         <li><a href="/#calculadora" class="hover:text-ouro-claro">Qual laje usar</a></li>
+        <li><a href="/cidades-atendidas/" class="hover:text-ouro-claro">Cidades atendidas</a></li>
       </ul>
     </div>
     <div>
@@ -658,15 +644,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>Site por <a href="https://grupopantarhei.com" class="hover:text-ouro-claro">Panta Rhei</a></p>
   </div>
 </footer>
+<!--/rodape-->
 
 <!-- barra fixa no celular (aparece depois do topo) -->
 <div id="barra-celular" class="fixed inset-x-0 bottom-0 z-40 translate-y-full border-t border-white/10 bg-noite-950/90 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-xl transition-transform duration-500 ease-solido data-[visivel]:translate-y-0 sm:hidden">
   <div class="grid grid-cols-[1fr_auto] gap-2">
-    <a href="#" class="btn btn-zap" data-zap="Olá! Vim pelo site e quero um orçamento de laje." data-cta="barra-whatsapp"><svg class="size-5"><use href="#i-zap"/></svg>Orçamento no WhatsApp</a>
+    <a href="#" class="btn btn-zap" data-zap="Olá! Vim pelo site e quero um orçamento de laje." data-cta="barra-whatsapp"><svg class="size-5"><use href="/assets/img/icones.svg#i-zap"/></svg>Orçar no WhatsApp</a>
     <a href="tel:+5543999371046" class="btn btn-vidro px-4" aria-label="Ligar" data-cta="barra-ligar"><svg class="size-5" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></a>
   </div>
 </div>
 
-<script src="assets/js/site.js?v=3" defer></script>
+<script src="assets/js/site.js?v=4" defer></script>
 </body>
 </html>
