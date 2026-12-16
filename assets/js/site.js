@@ -30,7 +30,7 @@
   const barra = $('#barra-celular');
   const aoRolar = () => {
     const y = window.scrollY;
-    topo.toggleAttribute('data-rolou', y > 40);
+    topo?.toggleAttribute('data-rolou', y > 40);
     barra?.toggleAttribute('data-visivel', y > window.innerHeight * 0.7 && !perto('#orcamento'));
   };
   const perto = (sel) => {
