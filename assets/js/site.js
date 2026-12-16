@@ -28,8 +28,14 @@
   /* ---------- topo e barra do celular ---------- */
   const topo = $('#topo');
   const barra = $('#barra-celular');
+  // barra de progresso de leitura no topo da tela
+  const progresso = document.createElement('div');
+  progresso.className = 'progresso';
+  progresso.setAttribute('aria-hidden', 'true');
+  document.body.prepend(progresso);
   const aoRolar = () => {
     const y = window.scrollY;
+    progresso.style.transform = `scaleX(${Math.min(1, y / Math.max(1, document.documentElement.scrollHeight - innerHeight))})`;
     topo?.toggleAttribute('data-rolou', y > 40);
     barra?.toggleAttribute('data-visivel', y > window.innerHeight * 0.7 && !perto('#orcamento'));
   };
